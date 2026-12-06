@@ -2,7 +2,7 @@
 A mobile-first, static group-chat frontend for an external simulation engine. The included interface does not generate simulated messages independently. Three placeholder characters are supplied in a starter group.
 
 ## Run
-Open `index.html` on a browser, or serve the folder using `python -m http.server 8000`. GitHub Pages can host the static file. Create a new repository named `social-nexus`, upload `index.html`, `README.md`, and `test.cjs`, then enable Settings > Pages > Deploy from a branch > main / (root). No repository was created by this delivery.
+Open `index.html` on a browser, or serve the folder using `python -m http.server 8000`. GitHub Pages can host the static file. The source files are committed to `tyronhuggins32-cmd/Group-chat`. Enable Settings > Pages > Deploy from a branch > main / (root) to publish. Pages deployment is not yet verified.
 
 ## ChatGPT subscription mode (manual)
 Send a message or choose ChatGPT bridge. Copy its prompt into your own ChatGPT conversation (including your existing engine instructions there), then paste the returned JSON into the bridge and import replies. This works without an API key; it is not automatic account authentication. No passwords, session cookies, or API keys are requested. Remotely hosted Sign in with ChatGPT plan usage needs OpenAI access approval: https://developers.openai.com/siwc/request-client-id . API billing is separate. The app does not access ChatGPT memories automatically.
