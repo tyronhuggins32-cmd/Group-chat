@@ -1,5 +1,5 @@
 # Social Nexus
-A mobile-first, static group-chat frontend for an external simulation engine. The included interface does not generate simulated messages independently. Three placeholder characters are supplied in a starter group.
+A mobile-first, static group-chat frontend for an external simulation engine. The included interface does not generate simulated messages independently. A Naruto campaign starter is supplied.
 
 ## Run
 Open `index.html` on a browser, or serve the folder using `python -m http.server 8000`. GitHub Pages can host the static file. The source files are committed to `tyronhuggins32-cmd/Group-chat`. Enable Settings > Pages > Deploy from a branch > main / (root) to publish. Pages deployment is not yet verified.
@@ -21,3 +21,8 @@ Groups, members and message history are kept in browser localStorage, not cloud-
 
 ## Verification
 Run `node --test test.cjs` to verify prompt generation and reply validation. Both inline JavaScript scripts were syntax-checked. Live engine connectivity, mobile Safari rendering, and GitHub Pages deployment were not tested.
+
+## Naruto: Children of the Third War (v0.2)
+The first workspace now starts with a Third Shinobi World War room. Existing workspaces get one new Naruto room without erasing their history. The four original Leaf NPCs are public introductions from the supplied NPC engine (seed 42, population 32). World Narrator is a separate speaker for roleplay scene updates. The player chooses their own character and actions. The new room contains a condensed prompt based on the five supplied engines, with the December chakra patch taking precedence over older eight-replacement rules (8/14/20 by rank). The browser does not execute the full NPC, war, power or battle engines yet; it can pass instructions through the manual ChatGPT bridge. Do not treat generated text as an engine-validated combat outcome. The raw supplied engine archives and hidden GM records have not been published in this public repo.
+
+Deployment: enable Pages at https://github.com/tyronhuggins32-cmd/Group-chat/settings/pages using main / (root). Automatic account authentication is not configured.
